@@ -50,7 +50,7 @@ This repo documents my cybersecurity learning journey on [TryHackMe](https://try
 
 ## Current Learning Path
 
-SOC Level 1 — 49% complete
+SOC Level 1 - 49% complete
 
 Completed: Linux Fundamentals (Parts 1 and 2), Nmap, Phishing Analysis Fundamentals, Junior Security Analyst Intro, Introduction to Cryptography, SOC L1 Alert Triage and Reporting, Wireshark and Packet Analysis.
 
@@ -61,6 +61,14 @@ In progress: Network Security Essentials, SOC Level 1 (continuing).
 ## Connect
 
 - TryHackMe: https://tryhackme.com/p/medot
-- Email: medot@pkholdings.net# Cybersecurity Journey
+- Email: medot@pkholdings.net## File Management
 
-- My hands-on cybersecurity learning path — tracking skills, labs, and progress toward becoming a SOC Analyst.
+- | Command | Description | Example |
+- |---------|-------------|---------|
+- | `touch` | Create a new empty file | `touch file.txt` |
+- | `mkdir` | Make/create a new directory | `mkdir myfolder` |
+- | `cp` | Copy a file or directory | `cp file.txt /tmp/` |
+- | `mv` | Move or rename a file | `mv old.txt new.txt` |
+- | `rm` | Remove/delete a file | `rm file.txt` |
+- | `rm -r` | Remove a directory and contents | `rm -r myfolder` |
+- | `file` | Determine file type | `file image.png` |
